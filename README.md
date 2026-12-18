@@ -1,16 +1,14 @@
-## Hi there 👋
+# Привет, я Tota
 
-<!--
-**Tota-tota/Tota-tota** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Разрабатываю приложения на Python. Больше всего интересуюсь бэкендом, интеграциями с API и автоматизацией тестов.
 
-Here are some ideas to get you started:
+**Стек** — Python, Django, Django REST Framework, PostgreSQL, Redis, SQLite, JavaScript, Docker Compose и GitHub Actions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Проекты
+
+| Проект | Что я сделал |
+| --- | --- |
+| [KnewIT](https://github.com/Tota-tota/knewit-project) | Учебная платформа на Django. Реализовал роли и доступ к группам, курсы, уроки и сдачу заданий. Интегрировал онлайн-аудиторию на LiveKit. |
+| [DevChat](https://github.com/Tota-tota/DevChat) | Локальный ИИ-чат для Windows. Реализовал выбор модели и резерв при лимитах, историю в SQLite, управление отправкой контекста и доступ по домашнему Wi-Fi. |
+
+Для обоих проектов настроил тесты в GitHub Actions. Инструкции по запуску есть в README репозиториев.
