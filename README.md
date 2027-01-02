@@ -40,4 +40,5 @@ CLI для инкрементальных сборок. В примере ниж
 ## Ещё проекты
 
 - [DevChat](https://github.com/Tota-tota/DevChat) — локальный ИИ-чат для Windows с выбором модели, историей в SQLite и управлением отправкой контекста.
+  В [v1.3.3](https://github.com/Tota-tota/DevChat/releases/tag/v1.3.3) DevChat повторно проверяет разрешения перед веб-запросами и читает явно вставленную HTTPS-ссылку в вопросе о свежих данных даже при выключенном автопоиске.
 - [CodeSentinel](https://github.com/Tota-tota/CodeSentinel) — CLI для статического анализа и ревью изменений Git.
